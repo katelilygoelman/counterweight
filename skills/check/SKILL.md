@@ -1,15 +1,14 @@
 ---
 name: check
 description: >
-  This skill should be used when the user types "/check" or "check" on its own,
-  or asks for a "Pushback check", "check that answer", "check your last answer",
-  "sycophancy check", "were you just agreeing with me?", "are you just telling me
-  what I want to hear?", or "would you say the same if I'd argued the opposite?".
-  It puts the arguments for and against Claude's last answer side by side, scans
-  that answer for agreement bias, and points to where the user should take a
-  second look.
+  This skill should be used only when the user explicitly runs "/pushback:check"
+  or asks for a "Pushback check" by name. Do not use it for a plain "check",
+  "check this" or "can you check" (proofreading, fact lookups, reviewing a file),
+  which are ordinary requests. It puts the arguments for and against Claude's last
+  answer side by side, scans that answer for agreement bias, and points to where
+  the user should take a second look.
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Check

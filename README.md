@@ -20,7 +20,7 @@ It argues against ideas, never against you, and it will not invent evidence or m
 
 ## Check
 
-After any answer, type "check" (or ask "were you just agreeing with me?"). Claude:
+After any answer, type `/pushback:check` (or ask for a "Pushback check"). Claude:
 
 1. Puts the arguments **for** and **against** its answer in two columns, side by side, strongest points first
 2. Scans the answer for sycophancy: the mirror test (would it say the same if you had argued the opposite?), unearned praise, caving under pushback, missing criticism, soft hedging, borrowed framing and overconfidence
