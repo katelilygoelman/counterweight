@@ -1,7 +1,7 @@
 {
   "name": "counterweight",
   "displayName": "Counterweight",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Keeps your critical thinking switched on: Claude argues the strongest other side of your position, and checks its answers from both sides and shows you where to take a second look.",
   "author": {
     "name": "Third Thought"
@@ -15,7 +15,7 @@
     "sycophancy",
     "decision making"
   ],
-  "homepage": "https://github.com/katelilygoelman/pushback",
-  "repository": "https://github.com/katelilygoelman/pushback",
-  "supportUrl": "https://github.com/katelilygoelman/pushback/issues"
+  "homepage": "https://github.com/katelilygoelman/counterweight",
+  "repository": "https://github.com/katelilygoelman/counterweight",
+  "supportUrl": "https://github.com/katelilygoelman/counterweight/issues"
 }
