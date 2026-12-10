@@ -4,7 +4,7 @@ Enhance your thinking and use AI as a tool. AI pushes back.
 
 ![Pushback icon](.claude-plugin/icon.png)
 
-AI is built to be helpful, and helpful can slide into agreeable. Pushback keeps your own thinking switched on. It gives Claude two modes you can call any time: one that argues the strongest honest case against your position, and one that checks whether Claude has just been telling you what you want to hear.
+AI is built to be helpful, and helpful can slide into agreeable. Pushback keeps your own thinking switched on. It gives Claude two modes you can call any time: one that argues the strongest honest case against your position, and one that checks Claude's answer from both sides and shows you where to take a second look.
 
 Pushback is part of Third Thought, a family of tools for using AI with judgment rather than on autopilot.
 
@@ -18,17 +18,16 @@ Ask Claude to "disagree with me", "push back on this", "argue the other side" or
 
 It argues against ideas, never against you, and it will not invent evidence or manufacture doubt the facts do not support. If your position is strong, it says so.
 
-## Sycophancy Check
+## Check
 
-After any answer, ask for a "sycophancy check", or ask "were you just agreeing with me?" Claude audits its last answer for:
+After any answer, type "check" (or ask "were you just agreeing with me?"). Claude:
 
-- The mirror test: would it have reached the same conclusion if you had argued the opposite?
-- Praise the content did not earn
-- Backing down under pushback without a new argument
-- Criticism it knew about but left out or buried
-- Caveats so soft that a "no" read as a "yes"
+1. Puts the arguments **for** and **against** its answer in two columns, side by side, strongest points first
+2. Scans the answer for sycophancy: the mirror test (would it say the same if you had argued the opposite?), unearned praise, caving under pushback, missing criticism, soft hedging, borrowed framing and overconfidence
+3. Gives a verdict of Clean, Mild or Significant
+4. Ends with **Take a second look**: the one to three places where you should slow down and think for yourself, and the question that would settle each one
 
-It gives a verdict of Clean, Mild or Significant and, if needed, rewrites the answer as it would have written it without knowing what you hoped to hear. If the original answer was fair, it defends it rather than inventing problems.
+If the original answer was fair, it says so rather than inventing problems.
 
 ## What this plugin runs and sends
 
@@ -39,7 +38,7 @@ Pushback contains instructions for Claude only. It runs no code, connects to no 
 | Component | Purpose |
 |-----------|---------|
 | `disagree-with-me` skill | Argues the opposite view and scores the stress test |
-| `sycophancy-check` skill | Audits Claude's last answer for agreement bias and corrects it |
+| `check` skill | Lays out for and against side by side, scans for agreement bias, and flags where to take a second look |
 
 ## License
 

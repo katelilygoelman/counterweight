@@ -1,8 +1,8 @@
 {
   "name": "pushback",
   "displayName": "Pushback",
-  "version": "0.1.0",
-  "description": "Keeps your critical thinking switched on: Claude argues the strongest other side of your position, and checks its own answers for telling you what you want to hear.",
+  "version": "0.2.0",
+  "description": "Keeps your critical thinking switched on: Claude argues the strongest other side of your position, and checks its answers from both sides and shows you where to take a second look.",
   "author": {
     "name": "Third Thought"
   },
