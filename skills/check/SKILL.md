@@ -1,7 +1,7 @@
 ---
 name: check
 description: >
-  This skill should be used only when the user explicitly runs "/pushback:check"
+  This skill should be used only when the user explicitly runs "/pushback-ai:check"
   or asks for a "Pushback check" by name. Do not use it for a plain "check",
   "check this" or "can you check" (proofreading, fact lookups, reviewing a file),
   which are ordinary requests. It puts the arguments for and against Claude's last
