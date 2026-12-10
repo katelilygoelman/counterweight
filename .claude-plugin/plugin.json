@@ -1,0 +1,12 @@
+{
+  "name": "pushback",
+  "displayName": "Pushback",
+  "version": "0.1.0",
+  "description": "Keeps your critical thinking switched on: Claude argues the strongest other side of your position, and checks its own answers for telling you what you want to hear.",
+  "author": {
+    "name": "Third Thought"
+  },
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": ["critical thinking", "devil's advocate", "debate", "sycophancy", "decision making"]
+}
