@@ -1,12 +1,18 @@
 {
-  "name": "pushback-ai",
-  "displayName": "Pushback",
-  "version": "0.2.2",
+  "name": "counterweight",
+  "displayName": "Counterweight",
+  "version": "0.3.0",
   "description": "Keeps your critical thinking switched on: Claude argues the strongest other side of your position, and checks its answers from both sides and shows you where to take a second look.",
   "author": {
     "name": "Third Thought"
   },
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
-  "keywords": ["critical thinking", "devil's advocate", "debate", "sycophancy", "decision making"]
+  "keywords": [
+    "critical thinking",
+    "devil's advocate",
+    "debate",
+    "sycophancy",
+    "decision making"
+  ]
 }

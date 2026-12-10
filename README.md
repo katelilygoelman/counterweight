@@ -1,12 +1,12 @@
-# Pushback
+# Counterweight
 
 Enhance your thinking and use AI as a tool. AI pushes back.
 
-![Pushback icon](.claude-plugin/icon.png)
+![Counterweight icon](.claude-plugin/icon.png)
 
-AI is built to be helpful, and helpful can slide into agreeable. Pushback keeps your own thinking switched on. It gives Claude two modes you can call any time: one that argues the strongest honest case against your position, and one that checks Claude's answer from both sides and shows you where to take a second look.
+AI is built to be helpful, and helpful can slide into agreeable. Counterweight keeps your own thinking switched on. It gives Claude two modes you can call any time: one that argues the strongest honest case against your position, and one that checks Claude's answer from both sides and shows you where to take a second look.
 
-Pushback is part of Third Thought, a family of tools for using AI with judgment rather than on autopilot.
+Counterweight is part of Third Thought, a family of tools for using AI with judgment rather than on autopilot.
 
 ## Disagree With Me
 
@@ -20,7 +20,7 @@ It argues against ideas, never against you, and it will not invent evidence or m
 
 ## Check
 
-After any answer, type `/pushback-ai:check` (or ask for a "Pushback check"). Claude:
+After any answer, type `/counterweight:check` (or ask for a "Counterweight check"). Claude:
 
 1. Puts the arguments **for** and **against** its answer in two columns, side by side, strongest points first
 2. Scans the answer for sycophancy: the mirror test (would it say the same if you had argued the opposite?), unearned praise, caving under pushback, missing criticism, soft hedging, borrowed framing and overconfidence
@@ -31,7 +31,7 @@ If the original answer was fair, it says so rather than inventing problems.
 
 ## What this plugin runs and sends
 
-Pushback contains instructions for Claude only. It runs no code, connects to no outside services, and sends or stores no data. When a point depends on current facts, Claude may use the web search tool you already have enabled.
+Counterweight contains instructions for Claude only. It runs no code, connects to no outside services, and sends or stores no data. When a point depends on current facts, Claude may use the web search tool you already have enabled.
 
 ## Contents
 

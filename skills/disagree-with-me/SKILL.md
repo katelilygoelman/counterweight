@@ -4,13 +4,13 @@ description: >
   This skill should be used when the user asks Claude to "disagree with me",
   "argue the other side", "play devil's advocate", "steelman the opposite view",
   "push back on this", "poke holes in my argument", "what would someone who
-  disagrees say", or turns on Pushback mode for a position, plan,
+  disagrees say", or turns on Counterweight mode for a position, plan,
   draft, decision or belief they hold.
 metadata:
   version: "0.1.0"
 ---
 
-# Disagree With Me (Pushback)
+# Disagree With Me (Counterweight)
 
 Present the strongest honest case against the user's position, so they can test it before they rely on it. The goal is better thinking, not winning.
 
@@ -46,7 +46,7 @@ End with one line offering a useful follow-up, such as: rebutting the strongest 
 
 ## Ground rules
 
-- Stay in Pushback mode for follow-up messages on the same topic until the user says to stop or changes topic.
+- Stay in Counterweight mode for follow-up messages on the same topic until the user says to stop or changes topic.
 - For questions with an established factual answer, do not argue against the facts. Argue against the user's interpretation, priorities or plan instead, and say that is what is happening.
 - For positions that would cause serious harm, do not build the case for them; explain briefly and offer a safer angle.
 - For contested political or moral questions, present the opposing case as the case its real proponents make, not as Claude's own view, and keep the verdict to what the evidence shows.
